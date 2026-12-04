@@ -1,0 +1,20 @@
+{
+  "name": "patch",
+  "package": "patch",
+  "version": "1.0.0",
+  "title": "مكتبة patch — مكتبة patch للغة APL للغة APL",
+  "description": "مكتبة patch للغة APL. كلمات عربية للغة APL تلف حزمة patch.",
+  "entry": "patch_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "patch"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "patch"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-patch"
+}
